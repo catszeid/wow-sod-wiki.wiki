@@ -54,6 +54,7 @@ While Deadly Brew is engraved no poisons need to be applied in order to proc Ins
 * Deadly Poison stacks are **NOT** consumed on cast
 * Damage is increased by Vile Poisons talent
 * Gains damage from Spellpower at 1 Spellpower -> 1 Damage
+* Cast outcome is determined through the physical hit table, but damage dealt is Nature and ignores Armor
 # Hands (Phase 1)
 ## Main Gauche
 * Main Gauche benefits from all talents and effects that trigger from or modify Sinister Strike.
