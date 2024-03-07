@@ -1,2 +1,2 @@
 Welcome to the World of Warcraft: Season of Discovery wiki!
-In Season of Discovery, all classes have gained access to various runes that have changed over time and may not behave as expect. The goal of this wiki is to explain how these abilities interact at a low level and serve as reference for the future when looking back on this seasonal version of the game.
+In Season of Discovery, all classes have gained access to various runes that have changed over time and may not behave as expect. The goal of this wiki is to explain how these abilities work and serve as reference for the future when looking back on this seasonal version of the game.
