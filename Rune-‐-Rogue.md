@@ -1,4 +1,4 @@
-Season of Discovery (SoD) added Runes to the game as unique class specific abilities and effects. Runes are applied to equipment of a specific slot to activate.
+Season of Discovery (SoD) added Runes to the game as unique class specific abilities and effects. Runes are engraved onto equipment of a specific slot to activate.
 
 # Chest (Phase 1)
 ## Deadly Brew
@@ -6,7 +6,7 @@ Season of Discovery (SoD) added Runes to the game as unique class specific abili
 * When you inflict any other poison on a target, you also inflict Deadly Poison.
 * Deadly Poison and Instant Poison now gain increased damage from your Attack Power.
 
-While Deadly Brew is applied no poisons need to be applied in order to proc Instant poison and will work with all weapon imbues other than rogue poisons.
+While Deadly Brew is engraved no poisons need to be applied in order to proc Instant poison and will work with all weapon imbues other than rogue poisons.
 ## Just a Flesh Wound
 * While Blade Dance is active, you take 20% reduced **Physical** damage
 * You have a 6% reduced chance to be critically hit by melee attacks
@@ -50,6 +50,12 @@ Quick Draw is a ranged attack that uses the ranged table.
 * Gains damage from Spellpower at 1 Spellpower -> 1 Damage
 # Hands (Phase 1)
 ## Main Gauche
+* Main Gauche benefits from all talents and effects that trigger from or modify Sinister Strike.
+* 15 Energy Cost (35 -> 15 mid P2)
+* 20 second cooldown
+* Normalized off-hand damage
+* Gain 10% Parry for 10 seconds
+* Awards 3 Combo Points (1 -> 3 mid P2)
 ## Mutilate
 * Mutilate benefits from all talents and effects that trigger from or modify Backstab unless otherwise specified.
 * 40 Energy Cost (60 -> 40 on Phase 2 launch)
@@ -62,21 +68,41 @@ Quick Draw is a ranged attack that uses the ranged table.
 * Saber Slash benefits from all talents and effects that trigger from or modify Sinister Strike.
 * 45 Energy cost
 * Normalized main hand damage
-* Apply Bleed effect (Max 3 stacks)
+* Apply Bleed effect (Max 3 stacks) (AP scaling damage per stack)
 * Awards 1 Combo Point
 ## Shadowstrike
 ## Shiv
 * Shiv benefits from all talents and effects that trigger from or modify Sinister Strike.
 * Cost is equal to `20 + 10 * weaponSpeed`. Ex: 1.4 Fist costs 34 Energy to cast Shiv.
 * Normalized off-hand damage
-* 100% chance to apply the poison from your off-hand weapon to the target (only if applied, not by Deadly Brew)
+* 100% chance to apply the poison from your off-hand weapon to the target (only if applied, not by Deadly Brew)*
 * Awards 1 Combo Point
 # Waist (Phase 2)
 ## Poisoned Knife
-Does not treat application of Deadly Brew Instant Poison properly for the poison application and rolls normally on the spell hit table
+* Poisoned Knife benefits from all talents and effects that trigger from or modify Sinister Strike.
+* 25 Energy Cost
+* 8 - 25 yd range
+* Normalized off-hand damage
+* 100% chance to apply the poison from your off-hand weapon to the target (only if applied, not by Deadly Brew)*
+* Awards 1 Combo Point
 ## Shadowstep
+* 25 yd range
+* 30 second cooldown
+* Uses the Global Cooldown (GCD) unlike other versions of the ability
+* May be used while snared, but does not remove the effect
+* Attempts to place you behind target enemy, but requires a path unlike other versions of this ability
+* Grants 70% increased movement speed for 3 seconds (overwriting active Sprint or similar move % effects)
 ## Shuriken Toss
+* 30 Energy
+* 25 yd range
+* Throw a shuriken at your enemy dealing damage equal to 15% of your Attack Power
+* Shuriken bounces to up to 4 additional nearby targets (within 10 yards of initial target) (Before 2nd week of P2 the bounce was unchained from initial target and was 15 yd range)
+* Awards 1 Combo Point
 # Feet (Phase 2)
 ## Master of Subtlety
+* Attacks made while stealthed and for 6 seconds after breaking stealth cause an additional 10% damage
+* The associated damage % increase is global and applies to poisons
 ## Rolling with the Punches
 ## Waylay
+# Footnotes:
+*Shiv and Poisoned Knife poison applications of an applied poison have a 1% chance to resist despite tooltip due to the spell hit table and an unavoidable 1% chance to Resist (Miss)
