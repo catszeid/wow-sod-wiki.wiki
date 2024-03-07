@@ -15,10 +15,39 @@ While Deadly Brew is applied no poisons need to be applied in order to proc Inst
 ## Quick Draw
 Quick Draw is a ranged attack that uses the ranged table.
 ## Slaughter from the Shadows
+* Reduces the Energy cost of your Backstab and Ambush abilities by 20
+* Does not apply to Mutilate
 # Legs (Phase 1)
 ## Between the Eyes
+* 35 Energy Cost
+* 20 yd range (no minimum range)
+* Finishing move that deals damage and stuns the target
+* Requires ranged weapon (Thrown do not count)
+* Damage based on Melee AP?
+* Stun based on Combo Points spent (1s per Combo Point)
 ## Blade Dance
+* 25 Energy
+* Finishing move that increases your Parry chance by 10% (was 5% + Combo Points until mid Phase 1)
+* Lasts longer per combo point
+* Provides 20% Physical damage reduction if Just a Flesh Wound is engraved
+
+`1 point: 14 seconds`
+
+`2 points: 18 seconds`
+
+`3 points: 22 seconds`
+
+`4 points: 26 seconds`
+
+`5 points: 30 seconds`
 ## Envenom
+* 35 Energy Cost
+* Finishing move that deals instant poison damage based on your Deadly Poison doses (stacks) on the target.
+* Gain 75% increased frequency (multiplicative) of applying Instant Poison for 1 second plus an additional 1 sec per combo point.
+* One does (Deadly Poison stack) is activated per combo point
+* Deadly Poison stacks are **NOT** consumed on cast
+* Damage is increased by Vile Poisons talent
+* Gains damage from Spellpower at 1 Spellpower -> 1 Damage
 # Hands (Phase 1)
 ## Main Gauche
 ## Mutilate
