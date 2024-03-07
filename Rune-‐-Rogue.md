@@ -77,6 +77,12 @@ While Deadly Brew is engraved no poisons need to be applied in order to proc Ins
 * Apply Bleed effect (Max 3 stacks) (AP scaling damage per stack)
 * Awards 1 Combo Point
 ## Shadowstrike
+* 20 Energy Cost
+* Requires Stealth
+* 25 yd range
+* Teleport behind your target and strike, causing 150% weapon damage (normalized) to the target.
+* Teleportation does **NOT** require a path
+* Awards 1 combo point.
 ## Shiv
 * Shiv benefits from all talents and effects that trigger from or modify Sinister Strike.
 * Cost is equal to `20 + 10 * weaponSpeed`. Ex: 1.4 Fist costs 34 Energy to cast Shiv.
@@ -109,6 +115,10 @@ While Deadly Brew is engraved no poisons need to be applied in order to proc Ins
 * Attacks made while stealthed and for 6 seconds after breaking stealth cause an additional 10% damage
 * The associated damage % increase is global and applies to poisons
 ## Rolling with the Punches
+* Each time you Dodge or Parry, you gain 6% increased Health, stacking up to 5 times.
+* Health gained per stack is not lost from current health when effect fades. (No health points are lost when stacks fade)
 ## Waylay
+* Your Ambush and Backstab hits unbalance your target, increasing the time between their melee attacks by 10%, and reducing movement speed by 50% for 8 sec.
+* This effect does not apply to boss mobs due to the associated snare
 # Footnotes:
 *Shiv and Poisoned Knife poison applications of an applied poison have a 1% chance to resist despite tooltip due to the spell hit table and an unavoidable 1% chance to Resist (Miss)
