@@ -30,7 +30,11 @@ Quick Draw is a ranged attack that uses the ranged table.
 ## Saber Slash
 ## Shadowstrike
 ## Shiv
-Does not treat application of Deadly Brew Instant Poison properly for the poison application and rolls normally on the spell hit table
+`Instantly attack with your off-hand weapon to deal normal off-hand weapon damage with a 100% chance to apply the poison from your off-hand weapon to the target. Slower weapons require more energy. Awards 1 combo point.
+
+Shiv benefits from all talents and effects that trigger from or modify Sinister Strike.`
+Cost is equal to `20 + 10 * weaponSpeed`. Ex: 1.4 Fist costs 34 Energy to cast Shiv
+*Shiv does not treat application of Deadly Brew Instant Poison properly for the poison application and rolls normally on the spell hit table
 # Waist (Phase 2)
 ## Poisoned Knife
 Does not treat application of Deadly Brew Instant Poison properly for the poison application and rolls normally on the spell hit table
