@@ -4,7 +4,7 @@ Season of Discovery (SoD) added Runes to the game as unique class specific abili
 ## Deadly Brew
 * If your weapon does not have a poison applied, it has a chance to trigger Instant Poison as if Instant Poison were applied.
 * When you inflict any other poison on a target, you also inflict Deadly Poison.
-* Deadly Poison and Instant Poison now gain increased damage from your Attack Power. Instant Poison gains 3% of Attack Power while Deadly Poison gains 3.6% of Attack Power per stack for the complete duration or 0.9% per tick per stack.
+* Deadly Poison and Instant Poison now gain increased damage from your Attack Power. Instant Poison gains 3% of Attack Power while Deadly Poison gains 3.6% (0.9% per tick) of Attack Power per stack.
 
 While Deadly Brew is engraved no poisons need to be applied in order to proc Instant poison and will work with all weapon imbues other than rogue poisons.
 ## Just a Flesh Wound
